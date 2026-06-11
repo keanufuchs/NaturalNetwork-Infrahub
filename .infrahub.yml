@@ -9,10 +9,6 @@ objects:
   - objects
 
 python_transforms:
-  - name: switch_hostname
-    file_path: transforms/python/switch_hostname.py
-    class_name: SwitchHostnameTransform
-    convert_query_response: true
   - name: ios_xe_switch_config
     file_path: transforms/python/ios_xe_switch_config.py
     class_name: IosXeSwitchConfigTransform
