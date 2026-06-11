@@ -22,6 +22,10 @@ jinja2_transforms:
     description: "Transform the switch interfaces"
     query: "dcim_switch_interfaces"
     template_path: "transforms/jinja/switch_interfaces.j2"
+  - name: vlan_config
+    description: "Transform the vlan configuration"
+    query: "ipam_vlan_config"
+    template_path: "transforms/jinja/switch_vlan.j2"
 
 queries:
   - name: dcim_switch_names
@@ -36,3 +40,5 @@ queries:
     file_path: queries/dcim_switch_full_config.gql
   - name: dcim_switch_ios_xe_config
     file_path: queries/dcim_switch_ios_xe_config.gql
+  - name: ipam_vlan_config
+    file_path: queries/ipam_vlan_config.gql

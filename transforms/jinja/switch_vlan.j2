@@ -1,0 +1,8 @@
+{% if data.IpamVLAN.edges and data.IpamVLAN.edges is iterable %}
+{% for vlan in data["IpamVLAN"]["edges"] %}
+{% set vlan_name = vlan.node.name.value %}
+{% set vlan_id = vlan.node.vlan_id.value %}
+vlan {{ vlan_id }}
+    name {{ vlan_name }}
+{% endfor %}
+{% endif %}
